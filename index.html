@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#8a004d" />
+  <meta name="description" content="REEVA — modern Indian gifting and fashion, touched with magic." />
+  <meta name="application-name" content="REEVA" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="REEVA" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16.png" />
+  <link rel="shortcut icon" href="assets/icons/favicon.ico" />
+  <title>REEVA — Touch of Magic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="magic-canvas" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header">
+    <a class="brand-mark" href="#home" aria-label="REEVA home">
+      <span class="brand-dot"></span>
+      <span>REEVA</span>
+    </a>
+    <nav aria-label="Primary navigation">
+      <a href="#story">Story</a>
+      <a href="#collection">Collection</a>
+      <a href="#craft">Craft</a>
+      <a href="#contact" class="nav-cta">Enter the world</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow glow-one"></div>
+      <div class="hero-glow glow-two"></div>
+
+      <div class="hero-copy" data-parallax="0.15">
+        <p class="eyebrow reveal">Modern Indian gifting · Kuala Lumpur</p>
+        <h1 class="reveal">A little tradition.<br><em>A touch of magic.</em></h1>
+        <p class="hero-text reveal">REEVA creates memorable pieces for celebrations, gifting and self-expression — beginning with statement potli bags and designed to grow into a world of colour, beauty and charm.</p>
+        <div class="hero-actions reveal">
+          <a class="button button-primary" href="#collection">Discover REEVA</a>
+          <a class="button button-ghost" href="#story">Our story</a>
+        </div>
+      </div>
+
+      <div class="hero-object-wrap" aria-label="REEVA logo sculpture">
+        <div class="orbit orbit-a"></div>
+        <div class="orbit orbit-b"></div>
+        <div class="logo-stage" id="logo-stage">
+          <div class="logo-card">
+            <img src="assets/reeva-logo.jpeg" alt="REEVA brand logo" />
+            <div class="logo-shine"></div>
+          </div>
+        </div>
+        <div class="floating-gem gem-1"></div>
+        <div class="floating-gem gem-2"></div>
+        <div class="floating-gem gem-3"></div>
+      </div>
+
+      <div class="scroll-cue"><span></span><small>Scroll to enter</small></div>
+    </section>
+
+    <section class="manifesto" id="story">
+      <div class="manifesto-sticky">
+        <p class="section-number">01 / The story</p>
+        <h2>Made for moments people remember.</h2>
+      </div>
+      <div class="manifesto-lines">
+        <p class="story-line">Rooted in Indian celebration.</p>
+        <p class="story-line">Refined for modern Malaysia.</p>
+        <p class="story-line">Feminine, expressive and unmistakably REEVA.</p>
+        <p class="story-line accent">Every detail should feel like magic.</p>
+      </div>
+    </section>
+
+    <section class="collection" id="collection">
+      <div class="section-heading reveal">
+        <p class="section-number">02 / The collection</p>
+        <h2>One brand.<br>Many beautiful worlds.</h2>
+      </div>
+
+      <article class="product-scene product-potli">
+        <div class="product-copy reveal">
+          <span class="product-tag">Launching first</span>
+          <h3>Potli bags,<br>reimagined.</h3>
+          <p>Elegant Indian-inspired bags created for weddings, festive gifting, bridesmaids, door gifts and statement occasions. Designed to feel premium, collectible and easy to personalise.</p>
+          <a href="#contact" class="text-link">Join the first drop <span>↗</span></a>
+        </div>
+        <div class="potli-visual" aria-hidden="true">
+          <div class="potli-shadow"></div>
+          <div class="potli-body">
+            <div class="potli-pattern"></div>
+            <div class="potli-rim"></div>
+            <div class="potli-cord cord-left"></div>
+            <div class="potli-cord cord-right"></div>
+            <div class="tassel tassel-left"></div>
+            <div class="tassel tassel-right"></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-scene product-beauty">
+        <div class="palette-visual" aria-hidden="true">
+          <div class="palette-lid"><span>REEVA</span><small>Touch of Magic</small></div>
+          <div class="palette-base">
+            <i style="--shade:#f2c8bd"></i><i style="--shade:#d6879b"></i><i style="--shade:#8d174e"></i>
+            <i style="--shade:#e4b55f"></i><i style="--shade:#b05e32"></i><i style="--shade:#542238"></i>
+            <i style="--shade:#d8a3c9"></i><i style="--shade:#7d3e83"></i><i style="--shade:#2e1630"></i>
+          </div>
+        </div>
+        <div class="product-copy reveal">
+          <span class="product-tag">The next chapter</span>
+          <h3>Colour with<br>character.</h3>
+          <p>A future beauty line inspired by rich Indian colour stories, wearable modern palettes and compact luxury — developed for everyday confidence and festive expression.</p>
+          <span class="coming-soon">In development</span>
+        </div>
+      </article>
+    </section>
+
+    <section class="craft" id="craft">
+      <div class="craft-intro reveal">
+        <p class="section-number">03 / The REEVA code</p>
+        <h2>Luxury should be felt<br>before it is explained.</h2>
+      </div>
+      <div class="craft-grid">
+        <article class="value-card reveal" data-tilt>
+          <span>01</span><h3>Iconic simplicity</h3><p>Distinctive forms, memorable details and a visual identity made to work from packaging to metal emblems.</p>
+        </article>
+        <article class="value-card reveal" data-tilt>
+          <span>02</span><h3>Modern Indian soul</h3><p>Cultural influence expressed with restraint — never costume, always contemporary.</p>
+        </article>
+        <article class="value-card reveal" data-tilt>
+          <span>03</span><h3>Gift-worthy finish</h3><p>Every touchpoint is designed to feel thoughtful, premium and ready for celebration.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="marquee" aria-label="Brand statement">
+      <div class="marquee-track">
+        <span>TOUCH OF MAGIC ✦ REEVA ✦ MODERN INDIAN LUXURY ✦</span>
+        <span>TOUCH OF MAGIC ✦ REEVA ✦ MODERN INDIAN LUXURY ✦</span>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-orb"></div>
+      <div class="contact-content reveal">
+        <p class="section-number">04 / Be first</p>
+        <h2>Enter the world<br>of REEVA.</h2>
+        <p>Be the first to receive launch updates, early-access drops and gifting collaborations.</p>
+        <form class="signup-form" id="signup-form">
+          <label class="sr-only" for="email">Email address</label>
+          <input id="email" type="email" placeholder="Your email address" required />
+          <button type="submit">Join the list <span>→</span></button>
+        </form>
+        <p class="form-note" id="form-note" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="footer-logo" href="#home">REEVA</a>
+    <p>Modern Indian gifting and fashion · Malaysia</p>
+    <p>© <span id="year"></span> REEVA. Touch of Magic.</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>
